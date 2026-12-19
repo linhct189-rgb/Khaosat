@@ -1,0 +1,29 @@
+CAP NHAT BIEU MAU (mau ban HTML) - BCNC Z189 ban PHP
+=====================================================
+Goi nay CHI thay giao dien 3 bieu tong hop va cua so xem truoc PDF:
+  1. Tong hop nhan cong khoi san xuat (tab "Nhan cong va nganh")
+  2. Ma tran nganh nghe (cung tab, phia duoi)
+  3. Tong hop dang ky them gio (trang "Them gio")
+Khong dong cham: api.php, config.php, thu muc data/, CSDL MySQL, phan quyen,
+ky so, khoa so, nhap lieu, bao xe ca, tong hop thang/nam.
+
+CACH CAP NHAT
+1. Sao luu truoc: tai thu muc public_html hien tai ve may (hoac nen zip tren hosting).
+2. Giai nen goi nay, upload DE LEN thu muc goc web (cung cho voi index.html):
+     index.html, sw.js, version.json, va toan bo thu muc assets/
+   (file cu trong assets/ co the giu nguyen, khong anh huong).
+3. Mo lai trang web. He thong tu nhan ban moi (version.json) va tai lai.
+   Neu van thay mau cu: nhan Ctrl + F5.
+
+TUY CHON AN/HIEN COT (luu rieng tren tung may):
+- Bieu nhan cong: An cot KLD, Hoc CT, An cot SP trong.
+- Ma tran nganh: Nha may, Thau phu, PVSX, Hoc CT, An cot SP trong;
+  "An / hien nganh" giu nhu cu (chi Admin luu cho toan he thong).
+- Them gio: An cot gio trong, An cot SP trong, Hien thi hang tong nhom
+  (truc tiep / gian tiep / thau phu).
+
+XEM TRUOC / IN PDF (ban r5 - bo phan quoc hieu, ten co quan dau trang)
+- Cua so "In PDF" hien dung trang PDF that, tu co gian theo man hinh (ca dien thoai).
+- Moi bieu dung 1 trang A4 ngang: Tong hop nhan cong (trang 1), Ma tran nganh + ky (trang 2),
+  Tong hop them gio (1 trang). Nut "In truc tiep" in dung cac trang nay.
+- Cot/hang dang an tren man hinh thi cung an tren PDF.
